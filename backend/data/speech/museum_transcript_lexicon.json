@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "source": "Mission 2.6 human error analysis; deterministic deployment lexicon",
+  "entities": [
+    {
+      "canonical": "Tutankhamun Galleries",
+      "variants": [
+        "Tutankhamen Galleries",
+        "Tutankhamun Gallery",
+        "the Tanghamun Gatheries",
+        "student common galleries",
+        "two tanks and one galley",
+        "Tututankhamun's gallery",
+        "Tututankhamun gallery"
+      ]
+    },
+    {
+      "canonical": "Grand Stairs",
+      "variants": [
+        "Grand Stair",
+        "grand steers",
+        "grands desk"
+      ]
+    },
+    {
+      "canonical": "Tut's Golden Burial Mask",
+      "variants": [
+        "Toots Goldenberry and Musk",
+        "Tert's Golden Burial Mass",
+        "T.A.R.T.'s Golden Burial Mass",
+        "Tut's Golden Burial Mass",
+        "Golden Burial Mass",
+        "Totsu Golden Barrier Mask"
+      ]
+    },
+    {
+      "canonical": "Burial Chamber of Pepynefer",
+      "variants": [
+        "burial chamber of Bibi Nefer",
+        "period chamber of Pabinefer",
+        "burial chamber of Pepinefer",
+        "burial chamber of Pepinifer",
+        "burial chamber of Pepinephyr",
+        "burial chamber of Papinepha",
+        "burial chamber of Papinephare",
+        "burial chamber of Pippinifer",
+        "burial chamber of Pepinapur",
+        "periodic chamber of Pippin if you hear",
+        "burial chamber of Pepinepha"
+      ]
+    },
+    {
+      "canonical": "Arsinoe the Second",
+      "variants": [
+        "Arishna the second",
+        "Arisno the second",
+        "Arsenio II",
+        "Asino II",
+        "Asuno II",
+        "Arsenault II",
+        "Asinoh II",
+        "Erisno II"
+      ]
+    },
+    {
+      "canonical": "Ramesses the Second",
+      "variants": [
+        "Romceus the second",
+        "Remassus II",
+        "Remesias II",
+        "Remeses II",
+        "Remesus II",
+        "Remisses II"
+      ]
+    },
+    {
+      "canonical": "Statue of Goddess Sekhmet",
+      "variants": [
+        "statue of God Sichmet",
+        "Statue of Goddess Sichmet",
+        "the stack of goddess Sekhmi",
+        "statue of goddess Sekhmi"
+      ]
+    },
+    {
+      "canonical": "King Khufu's Boat",
+      "variants": [
+        "King Khufu's word",
+        "King Khofu's book",
+        "King Khufu's board",
+        "King Khofu's boat"
+      ]
+    },
+    {
+      "canonical": "nearest restroom",
+      "variants": [
+        "nearest tourist room"
+      ]
+    },
+    {
+      "canonical": "Greek Roman Hall",
+      "variants": [
+        "Graeco Roman Hall",
+        "Greco Roman Hall"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "heard": "Show me the museum name",
+      "normalized_to": "Show me the museum map"
+    }
+  ]
+}

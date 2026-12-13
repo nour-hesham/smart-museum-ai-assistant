@@ -1,0 +1,30 @@
+.home-screen {
+  padding-top: 20px;
+}
+
+.home-screen-kicker {
+  margin: 0 0 9px;
+  color: var(--color-gold-dark);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.home-screen h1 {
+  max-width: 10ch;
+  margin: 0;
+  color: var(--color-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(40px, 12vw, 62px);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+
+.home-screen-description {
+  max-width: 34rem;
+  margin: 22px 0 0;
+  color: var(--color-muted);
+  font-size: 17px;
+  line-height: 1.62;
+}

@@ -1,0 +1,37 @@
+{
+  "description": "Deployment regression on Mission 2.6 clean general-ASR hypotheses; not a new untouched holdout result.",
+  "samples": 168,
+  "source_mission_2_6_baseline": {
+    "intent_accuracy": 0.9821428571428571,
+    "entity_accuracy_entity_required": 0.5512820512820513,
+    "task_success_overall": 0.5714285714285714
+  },
+  "intent_accuracy": 1.0,
+  "entity_required_samples": 156,
+  "entity_accuracy": 0.9102564102564102,
+  "task_success": 0.9166666666666666,
+  "normalized_samples": 48,
+  "failures": 14,
+  "by_accent": {
+    "arabic_english": {
+      "samples": 42,
+      "intent_accuracy": 1.0,
+      "task_success": 0.8809523809523809
+    },
+    "chinese_english": {
+      "samples": 42,
+      "intent_accuracy": 1.0,
+      "task_success": 0.9285714285714286
+    },
+    "indian_english": {
+      "samples": 42,
+      "intent_accuracy": 1.0,
+      "task_success": 0.9285714285714286
+    },
+    "other": {
+      "samples": 42,
+      "intent_accuracy": 1.0,
+      "task_success": 0.9285714285714286
+    }
+  }
+}

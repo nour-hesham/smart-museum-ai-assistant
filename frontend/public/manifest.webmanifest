@@ -1,0 +1,17 @@
+{
+  "name": "GEM Museum Assistant",
+  "short_name": "GEM Assistant",
+  "description": "Mobile museum information, QR and navigation assistant for the Grand Egyptian Museum.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f4eb",
+  "theme_color": "#f8f4eb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

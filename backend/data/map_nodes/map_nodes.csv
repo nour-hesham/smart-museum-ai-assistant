@@ -1,0 +1,81 @@
+node_key,item_id,label,node_type,floor,zone_or_hall,x_coord,y_coord,has_qr,can_be_current_location,can_be_destination,qr_code_url,is_navigation_only
+node_alexander_the_great,alexander_the_great,Alexander the Great,artifact,Second Floor,Greek Roman Hall,1176.0,775.0,True,True,True,/item/alexander_the_great,False
+node_arsinoe_ii,arsinoe_ii,Arsinoe II,artifact,Second Floor,Greek Roman Hall,1454.0,535.0,True,True,True,/item/arsinoe_ii,False
+node_atm,,ATM,facility,First Floor,Facilities / Services,1315.0,1822.0,False,False,True,,False
+node_burial_chamber_of_pepynefer,burial_chamber_of_pepynefer,Burial Chamber of Pepynefer,artifact,Second Floor,Houses of Eternity,384.0,535.0,True,True,True,/item/burial_chamber_of_pepynefer,False
+node_child_burial,child_burial,Child Burial,artifact,Second Floor,Houses of Eternity,183.0,775.0,True,True,True,/item/child_burial,False
+node_clinic,,Clinic,facility,First Floor,Facilities / Services,1454.0,1646.0,False,False,True,,False
+node_coffin_of_khety,coffin_of_khety,Coffin of Khety,artifact,Second Floor,Houses of Eternity,384.0,775.0,True,True,True,/item/coffin_of_khety,False
+node_column_of_king_ptolemy_ix,column_of_king_ptolemy_ix,Column of King Ptolemy IX,artifact,Between First and Second Floor,Grand Stairs,614.0,900.0,True,True,True,/item/column_of_king_ptolemy_ix,False
+node_doorway_of_king_amenemhat_i,doorway_of_king_amenemhat_i,Doorway of King Amenemhat I,artifact,Between First and Second Floor,Grand Stairs,614.0,1182.0,True,True,True,/item/doorway_of_king_amenemhat_i,False
+node_emperor_hadrian,emperor_hadrian,Emperor Hadrian,artifact,Second Floor,Greek Roman Hall,1464.0,775.0,True,True,True,/item/emperor_hadrian,False
+node_entrance,,Entrance,facility,First Floor,Grand Entrance Hall,875.0,2245.0,False,False,True,,False
+node_facilities,facilities,Facilities,hall,First Floor,Facilities / Services,1067.0,1501.0,True,True,True,/item/facilities,False
+node_gift_shop,,Gift Shop,facility,First Floor,Facilities / Services,1464.0,1822.0,False,False,True,,False
+node_golden_finger_toe_stalls_sandals,golden_finger_toe_stalls_sandals,Golden Finger & Toe Stalls & Sandals,artifact,Second Floor,Tutankhamun Galleries,334.0,362.0,True,True,True,/item/golden_finger_toe_stalls_sandals,False
+node_golden_throne,golden_throne,Golden Throne,artifact,Second Floor,Tutankhamun Galleries,334.0,237.0,True,True,True,/item/golden_throne,False
+node_graeco_roman_art,graeco_roman_art,Graeco-Roman Art,artifact,Second Floor,Greek Roman Hall,1176.0,535.0,True,True,True,/item/graeco_roman_art,False
+node_grand_entrance_hall,grand_entrance_hall,Grand Entrance Hall,hall,First Floor,Grand Entrance Hall,875.0,2116.0,True,True,True,/item/grand_entrance_hall,False
+node_grand_stairs,grand_stairs,Grand Stairs,hall,Between First and Second Floor,Grand Stairs,531.0,1350.0,True,True,True,/item/grand_stairs,False
+node_greek_roman_hall,greek_roman_hall,Greek Roman Hall,hall,Second Floor,Greek Roman Hall,1077.0,735.0,True,True,True,/item/greek_roman_hall,False
+node_hanging_obelisk_of_ramesses_ii,hanging_obelisk_of_ramesses_ii,Hanging Obelisk of Ramesses II,artifact,First Floor,Grand Entrance Hall,763.0,1600.0,True,True,True,/item/hanging_obelisk_of_ramesses_ii,False
+node_houses_of_eternity,houses_of_eternity,Houses of Eternity,hall,Second Floor,Houses of Eternity,484.0,735.0,True,True,True,/item/houses_of_eternity,False
+node_information_desk,,Information Desk,facility,First Floor,Grand Entrance Hall,1067.0,2173.0,False,False,True,,False
+node_king_khufus_boat,king_khufus_boat,King Khufu’s Boat,artifact,First Floor,King Khufu’s Boat Museum,410.0,1889.0,True,True,True,/item/king_khufus_boat,False
+node_king_khufus_boats_museum,king_khufus_boats_museum,King Khufu’s Boats Museum,hall,First Floor,King Khufu’s Boat Museum,640.0,1736.0,True,True,True,/item/king_khufus_boats_museum,False
+node_king_thutmose_iii,king_thutmose_iii,King Thutmose III,artifact,Between First and Second Floor,Grand Stairs,614.0,1276.0,True,True,True,/item/king_thutmose_iii,False
+node_prayer_room,,Prayer Room,facility,First Floor,Facilities / Services,1464.0,1396.0,False,False,True,,False
+node_pyramids_panorama,pyramids_panorama,Pyramids Panorama,hall,Second Floor,Pyramids Panorama,832.0,147.0,True,True,True,/item/pyramids_panorama,False
+node_ramesses_ii,ramesses_ii,Ramesses II,artifact,First Floor,Grand Entrance Hall,983.0,1869.0,True,True,True,/item/ramesses_ii,False
+node_rest_room_facilities,,Rest Room — Facilities,facility,First Floor,Facilities / Services,1156.0,1396.0,False,False,True,,False
+node_rest_room_greek_roman_hall,,Rest Room — Greek Roman Hall,facility,Second Floor,Greek Roman Hall,1067.0,437.0,False,False,True,,False
+node_rest_room_king_khufus_boat_museum,,Rest Room — King Khufu’s Boat Museum,facility,First Floor,King Khufu’s Boat Museum,594.0,1580.0,False,False,True,,False
+node_sphinx_of_king_amenemhat_iii,sphinx_of_king_amenemhat_iii,Sphinx of King Amenemhat III,artifact,Between First and Second Floor,Grand Stairs,614.0,1088.0,True,True,True,/item/sphinx_of_king_amenemhat_iii,False
+node_starbucks,,Starbucks,facility,First Floor,Facilities / Services,1156.0,1646.0,False,False,True,,False
+node_statue_of_goddess_sekhmet,statue_of_goddess_sekhmet,Statue of Goddess Sekhmet,artifact,Between First and Second Floor,Grand Stairs,614.0,994.0,True,True,True,/item/statue_of_goddess_sekhmet,False
+node_thirty_north,,30 North,facility,First Floor,Facilities / Services,1156.0,1822.0,False,False,True,,False
+node_tombs_of_queens,tombs_of_queens,Tombs of Queens,artifact,Second Floor,Houses of Eternity,183.0,535.0,True,True,True,/item/tombs_of_queens,False
+node_tutankhamun_galleries,tutankhamun_galleries,Tutankhamun Galleries,hall,Second Floor,Tutankhamun Galleries,832.0,427.0,True,True,True,/item/tutankhamun_galleries,False
+node_tuts_burial_chamber,tuts_burial_chamber,Tut’s Burial Chamber,artifact,Second Floor,Tutankhamun Galleries,1176.0,362.0,True,True,True,/item/tuts_burial_chamber,False
+node_tuts_coffins,tuts_coffins,Tut’s Coffins,artifact,Second Floor,Tutankhamun Galleries,1176.0,192.0,True,True,True,/item/tuts_coffins,False
+node_tuts_dagger,tuts_dagger,Tut’s Dagger,artifact,Second Floor,Tutankhamun Galleries,614.0,237.0,True,True,True,/item/tuts_dagger,False
+node_tuts_golden_burial_mask,tuts_golden_burial_mask,Tut’s Golden Burial Mask,artifact,Second Floor,Tutankhamun Galleries,832.0,237.0,True,True,True,/item/tuts_golden_burial_mask,False
+node_tuts_mummy_bands,tuts_mummy_bands,Tut’s Mummy Bands,artifact,Second Floor,Tutankhamun Galleries,1176.0,277.0,True,True,True,/item/tuts_mummy_bands,False
+J1,,J1,junction,First Floor,Grand Entrance Hall,875.0,2173.0,False,False,False,,True
+J10,,J10,junction,Between First and Second Floor,Grand Stairs,899.0,1501.0,False,False,False,,True
+J11,,J11,junction,Between First and Second Floor,Grand Stairs,763.0,1501.0,False,False,False,,True
+J12,,J12,junction,Between First and Second Floor,Grand Stairs,531.0,1406.0,False,False,False,,True
+J13,,J13,junction,Between First and Second Floor,Grand Stairs,531.0,1276.0,False,False,False,,True
+J14,,J14,junction,Between First and Second Floor,Grand Stairs,531.0,1088.0,False,False,False,,True
+J15,,J15,junction,Between First and Second Floor,Grand Stairs,531.0,900.0,False,False,False,,True
+J16,,J16,junction,Second Floor,Houses of Eternity / Central,531.0,735.0,False,False,False,,True
+J17,,J17,junction,First Floor,Grand Entrance Hall,899.0,1646.0,False,False,False,,True
+J18,,J18,junction,Second Floor,Greek Roman Hall,1003.0,735.0,False,False,False,,True
+J19,,J19,junction,Second Floor,Houses of Eternity / Central,614.0,826.0,False,False,False,,True
+J2,,J2,junction,First Floor,Grand Entrance Hall,875.0,1921.0,False,False,False,,True
+J20,,J20,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,832.0,615.0,False,False,False,,True
+J21,,J21,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,832.0,362.0,False,False,False,,True
+J22,,J22,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,1003.0,362.0,False,False,False,,True
+J23,,J23,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,1003.0,202.0,False,False,False,,True
+J24,,J24,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,832.0,525.0,False,False,False,,True
+J25,,J25,junction,Second Floor,Houses of Eternity / Central,614.0,735.0,False,False,False,,True
+J26,,J26,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,832.0,735.0,False,False,False,,True
+J27,,J27,junction,Second Floor,Houses of Eternity / Central,531.0,826.0,False,False,False,,True
+J28,,J28,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,614.0,362.0,False,False,False,,True
+J29,,J29,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,430.0,277.0,False,False,False,,True
+J3,,J3,junction,First Floor,Facilities / Services,983.0,1501.0,False,False,False,,True
+J30,,J30,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,832.0,192.0,False,False,False,,True
+J31,,J31,junction,Second Floor,Greek Roman Hall,1315.0,671.0,False,False,False,,True
+J32,,J32,junction,Second Floor,Houses of Eternity / Central,273.0,671.0,False,False,False,,True
+J33,,J33,junction,Second Floor,Greek Roman Hall,1156.0,671.0,False,False,False,,True
+J34,,J34,junction,Second Floor,Houses of Eternity / Central,384.0,671.0,False,False,False,,True
+J35,,J35,junction,First Floor,Grand Entrance Hall,899.0,1736.0,False,False,False,,True
+J36,,J36,junction,Between First and Second Floor,Grand Stairs,614.0,1406.0,False,False,False,,True
+J37,,J37,junction,First Floor,Grand Entrance Hall,763.0,1921.0,False,False,False,,True
+J38,,J38,junction,Second Floor,Tutankhamun Galleries / Panoramic Area,723.0,735.0,False,False,False,,True
+J4,,J4,junction,First Floor,Grand Entrance Hall,763.0,1736.0,False,False,False,,True
+J5,,J5,junction,Between First and Second Floor,Grand Stairs,763.0,1406.0,False,False,False,,True
+J6,,J6,junction,First Floor,Facilities / Services,1156.0,1501.0,False,False,False,,True
+J7,,J7,junction,First Floor,Facilities / Services,1315.0,1501.0,False,False,False,,True
+J8,,J8,junction,First Floor,Facilities / Services,1315.0,1646.0,False,False,False,,True
+J9,,J9,junction,First Floor,King Khufu’s Boat Museum,594.0,1736.0,False,False,False,,True

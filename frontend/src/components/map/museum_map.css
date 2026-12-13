@@ -1,0 +1,126 @@
+.museum-map-frame {
+  position: relative;
+  width: min(820px, 100%);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.16);
+}
+
+.museum-map-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1664 / 2344;
+  overflow: visible;
+  background: #f5ead7;
+}
+
+.destination-dot {
+  fill: rgba(71, 85, 105, 0.48);
+  stroke: #ffffff;
+  stroke-width: 5;
+  pointer-events: none;
+}
+
+.route-line-outline {
+  fill: none !important;
+  stroke: #ffffff;
+  stroke-width: 18;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.98;
+  pointer-events: none;
+}
+
+.route-line {
+  fill: none !important;
+  stroke: #0066ff;
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 1;
+  pointer-events: none;
+}
+
+.route-arrow-head {
+  fill: #0066ff;
+  stroke: #ffffff;
+  stroke-width: 0.8;
+  paint-order: stroke fill;
+}
+
+.route-pin-group {
+  pointer-events: none;
+}
+
+.start-pin-pulse {
+  fill: rgba(22, 163, 74, 0.28);
+  stroke: rgba(255, 255, 255, 0.95);
+  stroke-width: 7;
+}
+
+.end-pin-pulse {
+  fill: rgba(220, 38, 38, 0.28);
+  stroke: rgba(255, 255, 255, 0.95);
+  stroke-width: 7;
+}
+
+.start-pin {
+  fill: #16a34a;
+  stroke: #ffffff;
+  stroke-width: 8;
+}
+
+.end-pin {
+  fill: #dc2626;
+  stroke: #ffffff;
+  stroke-width: 8;
+}
+
+.pin-symbol {
+  fill: #ffffff;
+  font-size: 28px;
+  font-weight: 900;
+  pointer-events: none;
+  user-select: none;
+}
+
+.pin-label {
+  fill: #111827;
+  font-size: 44px;
+  font-weight: 900;
+  paint-order: stroke;
+  stroke: #ffffff;
+  stroke-width: 14;
+  stroke-linejoin: round;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (max-width: 640px) {
+  .museum-map-frame {
+    width: 100%;
+    border-radius: 16px;
+  }
+}
+
+.museum-map-frame--compact {
+  height: min(52dvh, 470px, calc((100vw - 32px) * 1.4087));
+  min-height: 330px;
+}
+
+.museum-map-frame--compact .museum-map-svg {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+@media (max-height: 700px) {
+  .museum-map-frame--compact {
+    height: 47dvh;
+    min-height: 300px;
+  }
+}

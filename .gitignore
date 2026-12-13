@@ -1,0 +1,48 @@
+# Local settings and dependencies
+.env
+.env.*
+!.env.example
+/.env.example
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Restricted datasets, recordings, weights and local outputs
+training_materials/
+backend/adapters/
+backend/tmp/
+backend/exports/
+backend/data/museum_items/source/
+frontend/public/audio-tests/
+qr_codes/generated/
+*.wav
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.zip
+*.log
+benchmark_kit/
+
+# Museum content supplied locally
+/backend/data/museum_items/
+/frontend/public/map.png
+/frontend/public/Map.png
+/frontend/public/item-images/
+/frontend/public/item_images/*
+!/frontend/public/item_images/placeholder.svg
+
+# Local archives and historical handoffs
+/*.pdf
+/ai_old_convesation/
+/database_exports/
+/DB_Schema_queries_results/
+/mission 2.7/
+/docs/archive/
